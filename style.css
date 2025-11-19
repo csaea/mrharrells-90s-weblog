@@ -1,11 +1,11 @@
 /* General body style */
 body {
-    font-family: Arial, sans-serif;
+    font-family: Tahoma, Verdana, "MS Sans Serif", sans-serif;
     margin: 20px;
     color: #333;
     text-align: center;
 
-    cursor: url('cursor.png') 16 16, auto;
+    cursor: url('cursor.png'), auto;
 
     /* Layered background: GIF behind a semi-solid color */
     background-image: url('00002-tile.gif');
@@ -15,7 +15,7 @@ body {
 }
 
 
-p, ul, ol, table,  img {
+p, ul, ol, table,  img, .kewl-box {
     line-height: 1.6;
     text-align: left;       /* Left-justify text */
     max-width: 700px;       /* Or whatever width looks good */
@@ -82,6 +82,7 @@ table {
     border-collapse: collapse;
     width: 50%;
     margin-top: 10px;
+    padding: 120px;
 }
 
 th, td {
@@ -92,4 +93,15 @@ th, td {
 th {
     background-color: #eee;
 }
+
+.table-style {
+    background-color: aliceblue;
+}
+
+.kewl-box {
+    border: 3px ridge #000;
+    background: #fef7d1;
+    padding-left: 20px;
+}
+
 
