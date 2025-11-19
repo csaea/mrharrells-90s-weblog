@@ -1,0 +1,95 @@
+/* General body style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #333;
+    text-align: center;
+
+    cursor: url('cursor.png') 16 16, auto;
+
+    /* Layered background: GIF behind a semi-solid color */
+    background-image: url('00002-tile.gif');
+    background-repeat: repeat;
+    background-position: top left;
+     /* stays on top of GIF */ 
+}
+
+
+p, ul, ol, table,  img {
+    line-height: 1.6;
+    text-align: left;       /* Left-justify text */
+    max-width: 700px;       /* Or whatever width looks good */
+    margin: 0 auto 1em auto; /* Center block and add some bottom margin */
+}
+
+.newstyle {
+    font-size: 50px;
+}
+
+.little-image {
+    width: 30px;
+}
+
+ul, ol {
+    padding-left: 20px;     /* Small left indent for bullets/numbers */
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+    color: #000;
+    padding-bottom: 5px;
+}
+h2 {
+    color: #6A0DAD;
+}
+h3 {
+    color: #82750B;
+}
+
+/* Paragraphs and links */
+p {
+    line-height: 1.6;
+}
+a {
+    color: blue;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Lists */
+ul {
+    list-style-type: square;
+}
+ol {
+    list-style-type: decimal;
+}
+
+/* Image */
+img {
+    border: 0px solid #fff;
+    border-radius: 8px;
+    display: block;
+}
+
+/* Table */
+table {
+    border-collapse: collapse;
+    width: 50%;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: left;
+}
+th {
+    background-color: #eee;
+}
+
