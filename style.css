@@ -1,19 +1,16 @@
 /* General body style */
 body {
     font-family: Tahoma, Verdana, "MS Sans Serif", sans-serif;
-    margin: 20px;
+    margin: 20px;  /* adds space at top */
     color: #333;
     text-align: center;
 
     cursor: url('cursor.png'), auto;
 
-    /* Layered background: GIF behind a semi-solid color */
     background-image: url('00002-tile.gif');
     background-repeat: repeat;
-    background-position: top left;
-     /* stays on top of GIF */ 
-}
 
+}
 
 p, ul, ol, table,  img, .kewl-box {
     line-height: 1.6;
